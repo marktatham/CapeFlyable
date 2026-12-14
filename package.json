@@ -1,0 +1,11 @@
+{
+  "name": "cape-flyable",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/engine.test.mjs",
+    "nightly": "node scripts/nightly.mjs",
+    "serve": "npx --yes serve docs"
+  },
+  "engines": { "node": ">=20" }
+}
