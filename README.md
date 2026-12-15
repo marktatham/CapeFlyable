@@ -1,5 +1,3 @@
-# CapeParagliding
-This project will show flying sites in the Cape and indicate which have flyable days.
 # Cape Flyable (web app)
 
 Paragliding forecasts for Cape sites, as a home-screen web app, plus a free cloud job that checks every night at 20:00 and pings your iPhone.
@@ -16,7 +14,10 @@ docs/                  the web app (served by GitHub Pages)
 scripts/nightly.mjs    the 8 pm check
 .github/workflows/nightly.yml   runs it at 18:00 UTC = 20:00 SAST
 test/engine.test.mjs   tests for the rules engine
+ios/                   native SwiftUI version (parked; needs an Apple developer account)
 ```
+
+Keep this layout: GitHub Pages serves only `/docs` (or the root), and GitHub Actions only runs workflows from `.github/workflows/` at the repo root.
 
 ## Setup (about 20 minutes, all in a browser)
 
@@ -28,7 +29,8 @@ test/engine.test.mjs   tests for the rules engine
 
 ### 2. Turn on the web app
 1. Repo **Settings › Pages**. Under Source choose **Deploy from a branch**, branch `main`, folder `/docs`, then **Save**.
-2. About a minute later your app is live at `https://<your-username>.github.io/cape-flyable/`.
+2. About a minute later your app is live at `https://<your-username>.github.io/CapeFlyable/`.
+   - Pages on a free GitHub account needs a **public** repo (Settings › General › Danger Zone › Change visibility).
 
 ### 3. Put it on your home screen
 1. Open that link in **Safari** on the iPhone.

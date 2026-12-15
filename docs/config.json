@@ -1,0 +1,22 @@
+{
+  "_note": "Starter values. Coordinates, elevations, directions and wind limits are APPROXIMATE: verify each site against SAHPA / club guides and your own experience.",
+  "alerts": { "enabled": true, "lookAhead": 5, "mode": "tripsAndTomorrow", "quietNights": false },
+  "sites": [
+    { "id": "signal-hill", "name": "Signal Hill", "kind": "Ridge", "lat": -33.918, "lon": 18.403, "elev": 350, "km": 8, "nightly": true,
+      "rules": { "directions": ["W", "NW"], "minWind": 8, "maxWind": 22, "maxGust": 28, "startHour": 11, "endHour": 19, "minHours": 3, "maxRain": 20, "daysInRow": 1 } },
+    { "id": "lions-head", "name": "Lion's Head", "kind": "Ridge", "lat": -33.935, "lon": 18.389, "elev": 450, "km": 9, "nightly": true,
+      "rules": { "directions": ["W", "NW"], "minWind": 8, "maxWind": 20, "maxGust": 26, "startHour": 11, "endHour": 19, "minHours": 3, "maxRain": 20, "daysInRow": 1 } },
+    { "id": "table-mountain", "name": "Table Mountain", "kind": "Ridge", "lat": -33.958, "lon": 18.403, "elev": 1060, "km": 6, "nightly": false,
+      "rules": { "directions": ["NW", "W"], "minWind": 10, "maxWind": 20, "maxGust": 25, "startHour": 10, "endHour": 17, "minHours": 4, "maxRain": 20, "daysInRow": 1 } },
+    { "id": "sir-lowrys", "name": "Sir Lowry's Pass", "kind": "Ridge", "lat": -34.150, "lon": 18.930, "elev": 420, "km": 50, "nightly": true,
+      "rules": { "directions": ["S", "SW"], "minWind": 12, "maxWind": 25, "maxGust": 30, "startHour": 10, "endHour": 17, "minHours": 4, "maxRain": 20, "daysInRow": 1 } },
+    { "id": "hermanus", "name": "Hermanus · Rotary Way", "kind": "Ridge", "lat": -34.405, "lon": 19.265, "elev": 300, "km": 120, "nightly": true,
+      "rules": { "directions": ["S", "SE"], "minWind": 12, "maxWind": 24, "maxGust": 28, "startHour": 10, "endHour": 17, "minHours": 4, "maxRain": 20, "daysInRow": 1 } },
+    { "id": "porterville", "name": "Porterville · Dasklip", "kind": "Thermal / XC", "lat": -32.960, "lon": 19.050, "elev": 760, "km": 150, "nightly": true,
+      "rules": { "directions": ["SW", "W", "NW"], "minWind": 5, "maxWind": 20, "maxGust": 25, "startHour": 10, "endHour": 17, "minHours": 4, "maxRain": 20, "daysInRow": 2 } },
+    { "id": "gydo", "name": "Gydo Pass · Ceres", "kind": "Thermal / XC", "lat": -33.220, "lon": 19.330, "elev": 1000, "km": 160, "nightly": true,
+      "rules": { "directions": ["NW", "W"], "minWind": 5, "maxWind": 18, "maxGust": 25, "startHour": 10, "endHour": 17, "minHours": 4, "maxRain": 20, "daysInRow": 2 } },
+    { "id": "wilderness", "name": "Wilderness", "kind": "Coastal", "lat": -33.990, "lon": 22.590, "elev": 200, "km": 430, "nightly": true,
+      "rules": { "directions": ["S", "SW"], "minWind": 12, "maxWind": 24, "maxGust": 28, "startHour": 10, "endHour": 18, "minHours": 4, "maxRain": 20, "daysInRow": 3 } }
+  ]
+}
